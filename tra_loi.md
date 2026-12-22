@@ -1,0 +1,3 @@
+1. Khi chưa đặt thứ tự lớp cho .overlay, chuột phải vào tên phòng khám rồi chọn Kiểm tra thì phần tử được chọn là tên phòng khám (p.site-name) trong header. Vì header có z-index: 10, còn .overlay chưa có z-index nên header nằm trên lớp phủ.
+
+2. Nếu bỏ position của .dialog, điểm tựa của nút "Đóng" là .overlay, vì đây là phần tử tổ tiên gần nhất có position (fixed). Nút sẽ nhảy lên góc trên bên phải của lớp phủ, tức góc màn hình.
